@@ -12,6 +12,7 @@ Run this command in powershell:
 
 `Import-Csv C:\scripts\Roles.csv | foreach{Add-WindowsFeature $_.name}`
 
+Roles:
 ![image](https://github.com/Neilitlib/RemoteAppSvr/assets/156208958/de447d4a-d723-46bd-95f5-bca17e36c007)
 
 * Activate if running "evaluation" edition:
