@@ -1,1 +1,1 @@
-Welcome to the RemoteAppSvr wiki!
+# See sidebar steps
