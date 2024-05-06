@@ -15,7 +15,7 @@ Run this command in powershell:
 Roles:
 ![image](https://github.com/Neilitlib/RemoteAppSvr/assets/156208958/de447d4a-d723-46bd-95f5-bca17e36c007)
 
-* Activate if running "evaluation" edition:
+* Activate Windows if running "evaluation" edition:
 
 DISM /Online /Set-Edition:ServerStandard /ProductKey:xxxxx-xxxxx-xxxxx-xxxxx-xxxxx /AcceptEula
 
