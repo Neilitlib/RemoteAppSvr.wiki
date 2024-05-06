@@ -1,6 +1,12 @@
 Create c:\scripts folder
 
-Place the Roles.csv in that folder
+Download the Rolse.csv file:
+
+https://github.com/Neilitlib/RemoteAppSvr/blob/main/Roles.csv
+
+![image](https://github.com/Neilitlib/RemoteAppSvr/assets/156208958/0fe50ed6-1d01-49aa-a77a-4256c39ce7f6)
+
+Place the Roles.csv in that scripts folder
 
 Run this command in powershell:
 
