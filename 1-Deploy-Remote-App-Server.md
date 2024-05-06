@@ -1,6 +1,6 @@
 Create c:\scripts folder
 
-Download the Rolse.csv file:
+Download the Roles.csv file:
 
 https://github.com/Neilitlib/RemoteAppSvr/blob/main/Roles.csv
 
