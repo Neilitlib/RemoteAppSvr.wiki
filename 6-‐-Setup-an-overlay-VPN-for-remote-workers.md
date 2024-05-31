@@ -1,0 +1,1 @@
+Something like TailScale which already leverages SSO from your 365 accounts, so people can work even if your clients ISP effs up their static addresses during an unreported and unscheduled upgrade that your IT team didn't know was evening happening until after the fact and you started getting tickets... so you can avoid that scenario
